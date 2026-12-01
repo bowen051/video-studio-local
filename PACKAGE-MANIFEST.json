@@ -1,0 +1,1471 @@
+{
+  "package": "video-studio-local",
+  "built_date": "2026-12-01",
+  "kind": "portable-skill-source",
+  "files": {
+    "01_motion_video_generation/hyperframes/skills/animejs/SKILL.md": {
+      "bytes": 3309,
+      "sha256": "1ca46135880d2475c7149d5e54fc41ce3d85d63809fddfdb4f4ded649120f8de"
+    },
+    "01_motion_video_generation/hyperframes/skills/contribute-catalog/SKILL.md": {
+      "bytes": 7243,
+      "sha256": "bfae812b3e4b6c0dff55d82cdea4464df2aebea9d8e2ee9b0b63b00cd3e969db"
+    },
+    "01_motion_video_generation/hyperframes/skills/contribute-catalog/templates.md": {
+      "bytes": 11450,
+      "sha256": "c1cd5f9328dd2fb02ab8103a814255f8d3fed4ce62d5da17cacf06fe2cec6696"
+    },
+    "01_motion_video_generation/hyperframes/skills/css-animations/SKILL.md": {
+      "bytes": 3889,
+      "sha256": "a8239c96ac9400e40b806ad0b14a059cf643c58fcef4bfdc630723fa130f93ef"
+    },
+    "01_motion_video_generation/hyperframes/skills/gsap/references/effects.md": {
+      "bytes": 8761,
+      "sha256": "e4a3e157c746963d341d7fb9a5a721ff5952b51a52a1d79843a749a8de8b6693"
+    },
+    "01_motion_video_generation/hyperframes/skills/gsap/scripts/extract-audio-data.py": {
+      "bytes": 6463,
+      "sha256": "7709b60d42730fc93a348c205ab565158d240b70051d109fcc844b215d56fa4f"
+    },
+    "01_motion_video_generation/hyperframes/skills/gsap/SKILL.md": {
+      "bytes": 7776,
+      "sha256": "d65cfadd0040f3b72377b43e5ccc088925a1397f19fcd258abcf4ed72100aa16"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes-cli/SKILL.md": {
+      "bytes": 8949,
+      "sha256": "a7b870543b0b86f71cd2a0c57de80ba5bd3d40616f92a3f9d6b230180780f4d9"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes-media/SKILL.md": {
+      "bytes": 14704,
+      "sha256": "8716eaeef8e36a21ba727a3d955c22c58f403b236a94e8900cd785fcd67343df"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes-registry/examples/add-block.md": {
+      "bytes": 1232,
+      "sha256": "0e3353755c4ef55e53570d1266a4a43b2c5aef9bbe41276430e38cfa6580b83a"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes-registry/examples/add-component.md": {
+      "bytes": 1473,
+      "sha256": "d06992d31eec617a91f5c34630c9274c52dd07898bd24f10a869d0d1cab5af29"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes-registry/references/demo-html-pattern.md": {
+      "bytes": 1884,
+      "sha256": "dfc50cd33eff2c2be75437786fc3e851ab0085f7d453fb35b3380ecf9a6e9f04"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes-registry/references/discovery.md": {
+      "bytes": 2704,
+      "sha256": "fdc924e4b9103d66880317e75bdc54e842713460ed64a7fd74d891b4b64097d5"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes-registry/references/install-locations.md": {
+      "bytes": 1519,
+      "sha256": "83793e7d6aeea9a751755e4bd23ea48182ff9af082287b98a1192343d2571dd1"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes-registry/references/wiring-blocks.md": {
+      "bytes": 3127,
+      "sha256": "c2045d3f31772d211bb92668264402a5c21d208870fa64398481212a645c9eb9"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes-registry/references/wiring-components.md": {
+      "bytes": 2402,
+      "sha256": "fbde46726debef9d61286ae54b3b2491e0df51e87416c1b059106bb076a346ce"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes-registry/SKILL.md": {
+      "bytes": 4278,
+      "sha256": "0248bfb9968d53ea8f9e4b5f7f5a8eb9e72f21108022580f7eba2fba7e26b234"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/data-in-motion.md": {
+      "bytes": 1296,
+      "sha256": "22084b4460a8f815d923b972a908f937c1e573bbbc7a865f6f2979ec2ae7ff15"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/house-style.md": {
+      "bytes": 5097,
+      "sha256": "87998bceff74ed6fb017db5b6b87c2df19972a07bb4a3cbb28618da823ff54de"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/palettes/bold-energetic.md": {
+      "bytes": 417,
+      "sha256": "17bc6b7889302151b4e5c84c0c6a33df676647078011d9decb2b68810e3baa7f"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/palettes/clean-corporate.md": {
+      "bytes": 410,
+      "sha256": "d0c8c86838abb77985609629afe600d0ca365eccd835820f309959e8a85cba9d"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/palettes/dark-premium.md": {
+      "bytes": 389,
+      "sha256": "abfecbf7e8dca3b674376590a0467aac3e13b2135022ae4ec519c4b27c2303b1"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/palettes/jewel-rich.md": {
+      "bytes": 394,
+      "sha256": "17c8f7506469f66bca4e27ef78c19f0bcbf250f88fe840e3043816b7041c4fc5"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/palettes/monochrome.md": {
+      "bytes": 454,
+      "sha256": "fe8586f6d70707098859063bdef34d68084f02cf7d5aaa436d4c9915a7ae3748"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/palettes/nature-earth.md": {
+      "bytes": 399,
+      "sha256": "9710549b17487787fef3c7cb459cfd6e4ac28c1593bf471fcf55a3b4e546beed"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/palettes/neon-electric.md": {
+      "bytes": 380,
+      "sha256": "35225bf8d2cd37223e88e0bc59b0a96bc8adeda7225389b3df97b675cfd33dfb"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/palettes/pastel-soft.md": {
+      "bytes": 392,
+      "sha256": "ed4e25bb5f4953c002e55a53320249621437e03b5a11d43e3c1bd32c869b6d95"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/palettes/warm-editorial.md": {
+      "bytes": 411,
+      "sha256": "c467ee3cc0bbf4b2bedccc8106e18293b8a06dbac8f092b10300492da0e0559a"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/patterns.md": {
+      "bytes": 5539,
+      "sha256": "6872af2ed72083340fc25f23f08b7fabfcd9fd99c1e1b5aa84027779210fcba5"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/audio-reactive.md": {
+      "bytes": 3064,
+      "sha256": "f0d83c24fa40d42a74f972ccf3b5254d7706cb063d16b8b41f87dc668a418f49"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/beat-direction.md": {
+      "bytes": 13804,
+      "sha256": "26459670fd0a62512c25789167094d0e69d04b257aee37d8591e1b3c417ddae2"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/captions.md": {
+      "bytes": 7880,
+      "sha256": "c3a120bd1000fb8dd43da72da9a16b36d5381f4d2fe605ed9d63b1513116e4bd"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/css-patterns.md": {
+      "bytes": 8312,
+      "sha256": "39c4af128cdd3ed9d1be652a88c3e4d01cb0daf744dfde3db7197014cd1a38d8"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/design-picker.md": {
+      "bytes": 12209,
+      "sha256": "e529493473443dc729d9b79b8d8ba31d38482f3b5e300df7f577b997d65375a2"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/dynamic-techniques.md": {
+      "bytes": 7846,
+      "sha256": "1a72b7b6f94ac59e58dbc949c3454161fcfdd0aa1818d1e9c21ec472ddc56662"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/html-in-canvas-patterns.md": {
+      "bytes": 17166,
+      "sha256": "5e7c801c65d8f34f38c535bc9ed6808ebb6f475f166347bf71a453eb87614e9a"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/motion-principles.md": {
+      "bytes": 11581,
+      "sha256": "18ff430666d83833fca25b45e42606b0ab64fbaf91c9b91ba7ce74624cf6acfb"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/narration.md": {
+      "bytes": 3482,
+      "sha256": "6002bb2a2270149a8955068d5952fc57cd22594649f576b3e8c38057846610b6"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/prompt-expansion.md": {
+      "bytes": 5777,
+      "sha256": "734686e2bcf98e5b77ee1fe7bbc7ad34be0b83017680fe80dc1ee3e0b941e1de"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/techniques.md": {
+      "bytes": 20836,
+      "sha256": "0038264769a32ee0b3799fceb475de646d339cf1bc55c950c6fbe08c85fdddf7"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/text-effects.md": {
+      "bytes": 4064,
+      "sha256": "69c6da156c060f977a908fe361b3e6fac877c9ba95fd9921c74077c4f70fa051"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transcript-guide.md": {
+      "bytes": 5864,
+      "sha256": "7f0176536bc5620962efd48d5643ab556b50590b9730ffe0fd6234bfb24ea566"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions.md": {
+      "bytes": 12845,
+      "sha256": "f98eed0c034cfc2e2ddd5647f224f64c2fdc1fe6809ccfce2a90689ec9e6024d"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/catalog.md": {
+      "bytes": 6290,
+      "sha256": "557b5b30be7b68f95d8481209b1a2f0a0e1df23f65de9b08f86697d0e6159a54"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-3d.md": {
+      "bytes": 421,
+      "sha256": "e1c3888dd0a2d4b36d25200c1e5ef9038649ae63953865e4b2c4c40fb028d7dd"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-blur.md": {
+      "bytes": 1787,
+      "sha256": "fd3eef889a517e1dd985ca816f36f1abfb43420a4b664d4fcc453554cdf561f9"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-cover.md": {
+      "bytes": 1448,
+      "sha256": "ba4e5926791c9e6a0a069e20afc91324acb018903f43b4b3f2866d9654f5b7eb"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-destruction.md": {
+      "bytes": 4484,
+      "sha256": "7cce7bbd9ebc64176c9ff4fe40ec97273c9c171524d89f853c0651e713949361"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-dissolve.md": {
+      "bytes": 2462,
+      "sha256": "47c11ca0a715675c2788aa4a162a652b5dc5f1773b058ea93e9907af56a4eb7c"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-distortion.md": {
+      "bytes": 1803,
+      "sha256": "7140650692926959bd5459ca5c478a9b4f137cc76fb92b9138e3b0d353677c06"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-grid.md": {
+      "bytes": 370,
+      "sha256": "c62b17058aa7ba42d34df29436b6b4233e47ff2b72f2c7ce0963c75bdec45144"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-light.md": {
+      "bytes": 2376,
+      "sha256": "53f0422d3f6dd2584a30501f84e4f09c9b515f605d51ed264a2061567dda15db"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-mechanical.md": {
+      "bytes": 1613,
+      "sha256": "4fed48fa659a4b215a996beeea619d244e6c893700178b1f969c17f2ee0a8612"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-other.md": {
+      "bytes": 838,
+      "sha256": "2156e4fcc3b42cba9e0d9e268944269057fb48ff15fc1983e3ff9386fa2a8cf8"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-push.md": {
+      "bytes": 1195,
+      "sha256": "d526a9612483472de4d865ae27061c98842a5155973dd0cec37fac4998dc1b97"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-radial.md": {
+      "bytes": 1060,
+      "sha256": "5d8f20de439e3f2c8d45df11c8acbe31dc1b9342e2d54bbe66b451cf81ca0a1b"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/transitions/css-scale.md": {
+      "bytes": 715,
+      "sha256": "3c0cb33d6c844a7265379225f3241d8964afcc908ee757a1ebfb1700a5320ea7"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/typography.md": {
+      "bytes": 9326,
+      "sha256": "d0ef1c5666a5b7a5f2af0c5701d17e63017eafc07499830c6616ccdcb21befc8"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/references/video-composition.md": {
+      "bytes": 3704,
+      "sha256": "7e9e618f3e712f87af6cf44074c9aab3aa709045fd8d9da21c00a8c2a42126ae"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/scripts/animation-map.mjs": {
+      "bytes": 19405,
+      "sha256": "eacb3cc40fbabadd66b673d145f2423996abdfc398c62275cbadf677065bb215"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/scripts/contrast-report.mjs": {
+      "bytes": 12574,
+      "sha256": "81c656a9acd23b239eb0b9c8a1da654a37282a06e28d2ed4987b436bf3d4ee20"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/scripts/package-loader.mjs": {
+      "bytes": 8328,
+      "sha256": "278067c09711a20c014f5e8d2e5a358c42a5d49b054503516a693a37b9829ad6"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/SKILL.md": {
+      "bytes": 31566,
+      "sha256": "62f6ec3fbcb968dda66349ceca88b3578df2088cdb5d946b1de5fbe6d5f9e04c"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/templates/design-picker.html": {
+      "bytes": 44098,
+      "sha256": "c417139fef8e21b34d56a85cedda8b9597c9574e0727ce603a4743c4ee592c1a"
+    },
+    "01_motion_video_generation/hyperframes/skills/hyperframes/visual-styles.md": {
+      "bytes": 11765,
+      "sha256": "2f2e185a6e3480ab9187071c5cda22295088f6f2a727ec373c13823c23b14859"
+    },
+    "01_motion_video_generation/hyperframes/skills/lottie/SKILL.md": {
+      "bytes": 3397,
+      "sha256": "35551db7646402f60c9622d64534b59a9a4aeaecf63253142bb295b4f6f34d94"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/.gitkeep": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/.gitignore": {
+      "bytes": 16,
+      "sha256": "975bd96543101813e4923824631bbca68bfba96107a4c872a74def48d8b001e6"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/run.sh": {
+      "bytes": 8421,
+      "sha256": "b6ceead2abf0f155ca816c2a696e0ea4db9d0b2d55bba5ad1407d65ccbd23399"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/.gitignore": {
+      "bytes": 128,
+      "sha256": "dfeca00985d7133f301ce322e69359f20b7df359c9724067fcee6079b605ab8e"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/expected.json": {
+      "bytes": 1772,
+      "sha256": "0a6f8a3fc564abefd007fe0c80428698910905e73c6389749a6163c0e2cfbc8b"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/hf-src/index.html": {
+      "bytes": 1837,
+      "sha256": "8a2551b3517f1b50cfef228ad6f62fbee356f6fdb94228cbb64a8b5bed255e87"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/README.md": {
+      "bytes": 2221,
+      "sha256": "12dfb3609e2be9b112ea92036049296cbfa11696bda471e79c6061eeb2d3009e"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/package.json": {
+      "bytes": 296,
+      "sha256": "f9037f73cfc4bc7ad28fcd4bb140d7e6fa6cccf282e52bc27164ccc56a40cf9c"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/remotion.config.ts": {
+      "bytes": 497,
+      "sha256": "105f9af576e76af26840b1ba6ccfd0f98415a26ecf00c2895490ae77fc1d9a06"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/index.ts": {
+      "bytes": 109,
+      "sha256": "957e481dd33a29b4a55ae0e95dbf763b7e48c37c427ca4bd1275faf34bc07a74"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/Root.tsx": {
+      "bytes": 259,
+      "sha256": "e3e158828c415ba90c158755d997eff6d5034e4ccd5c16dec7c5f271bcb3cc06"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/TitleCard.tsx": {
+      "bytes": 773,
+      "sha256": "6ffcc488718b52a5206332881186331a9424e9c14d06c64ecc8219bff7718f8f"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/tsconfig.json": {
+      "bytes": 337,
+      "sha256": "cc24d56b89415ebbfdff594c246957974a16c8603803fedeff515edbee5f5c58"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/.gitignore": {
+      "bytes": 215,
+      "sha256": "cbb4f717d6250eaee0f2c345417c80ef82b7db570d37f1128ad2c02f7788727e"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/expected.json": {
+      "bytes": 2002,
+      "sha256": "ecc0cfa050dde50b018b9d014c5b4fb710f44d2e016111ea60dd358bdadc60be"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/index.html": {
+      "bytes": 3782,
+      "sha256": "a406157afd13831c077745aabd3735336911342f28cb091fa4086483c22e5225"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/README.md": {
+      "bytes": 3152,
+      "sha256": "09a12cc6b77d74533998e622dd7878f931a051991168a6c26bef743f47655b82"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/package.json": {
+      "bytes": 298,
+      "sha256": "54130e2f8e546c5a0d22e8f90cb08e13d3c0e4efa0bf258796f0503c47e87a58"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/remotion.config.ts": {
+      "bytes": 497,
+      "sha256": "105f9af576e76af26840b1ba6ccfd0f98415a26ecf00c2895490ae77fc1d9a06"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/index.ts": {
+      "bytes": 109,
+      "sha256": "957e481dd33a29b4a55ae0e95dbf763b7e48c37c427ca4bd1275faf34bc07a74"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/MultiScene.tsx": {
+      "bytes": 2367,
+      "sha256": "a6c10fcbe7668cd0b8aca25d1423e53be4acb6cf37e51fa03bd73b8152a60fc8"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/Root.tsx": {
+      "bytes": 264,
+      "sha256": "0d17fc76061ebcddfeabeea2caeb721b0f0fe7d2c6cd1e2fea116d5832dc49c1"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/tsconfig.json": {
+      "bytes": 337,
+      "sha256": "cc24d56b89415ebbfdff594c246957974a16c8603803fedeff515edbee5f5c58"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/setup.sh": {
+      "bytes": 1244,
+      "sha256": "312bf8f2958afd8ebc21dc73479eef4b92c30623584b99293614b984965a553c"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/.gitignore": {
+      "bytes": 128,
+      "sha256": "dfeca00985d7133f301ce322e69359f20b7df359c9724067fcee6079b605ab8e"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/expected.json": {
+      "bytes": 3448,
+      "sha256": "5b9f50d2558629864cd2a576104d1141fcbe4dbad115f767184041eba4a1372f"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/index.html": {
+      "bytes": 9102,
+      "sha256": "311495e83d8d6b2c566be26c49112a7a7e1a499cbc512b3c2d98541e622e3e16"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/README.md": {
+      "bytes": 5026,
+      "sha256": "cc18dd2d50e77116a733264294d59360a7a908d3a83cafb7825f911c1269648e"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/package.json": {
+      "bytes": 319,
+      "sha256": "dea1bb6534c27d6cf15e1987f43eb994cc7be9a93b81d60c50c7099b52742876"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/remotion.config.ts": {
+      "bytes": 497,
+      "sha256": "105f9af576e76af26840b1ba6ccfd0f98415a26ecf00c2895490ae77fc1d9a06"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/AnimatedNumber.tsx": {
+      "bytes": 740,
+      "sha256": "0f10007f91bc101fc4ad583b2456b6283cdf08b15a64f0028e43d45f1e3fd4b0"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/StatCard.tsx": {
+      "bytes": 1474,
+      "sha256": "e22d82bcdac1848059667ad9dc78f748337743cefa13fbb2514d0df20054b5d7"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/UnderlinedText.tsx": {
+      "bytes": 1154,
+      "sha256": "356978f113c97f9ca3fb7dd81b830d1abf91bad67b36a7fb10641816e2df9b34"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/index.ts": {
+      "bytes": 109,
+      "sha256": "957e481dd33a29b4a55ae0e95dbf763b7e48c37c427ca4bd1275faf34bc07a74"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/Root.tsx": {
+      "bytes": 681,
+      "sha256": "113fdac2ac92f90f135abbcc1e24ace0fd2ff50f861c93db94599f82771f1985"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/OutroScene.tsx": {
+      "bytes": 423,
+      "sha256": "356071b5cb883c9c637ccb97a17732839d885e4a3cdac31d2734a474050036e0"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/StatsScene.tsx": {
+      "bytes": 676,
+      "sha256": "6a7b3f777ce4762f54fe86961f2050b696a4810d06616cf3bd0db6d9addcad38"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/TitleScene.tsx": {
+      "bytes": 1230,
+      "sha256": "24cabaabcd364c3e434aa8ac46929830c54eca3edaf355c143f0bac8b1d851c3"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/Stargazed.tsx": {
+      "bytes": 970,
+      "sha256": "151be9c45dbb626de4ad148f6a099b94b8cf1e717b79e98f9409a398cf4d8bb6"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/tsconfig.json": {
+      "bytes": 337,
+      "sha256": "cc24d56b89415ebbfdff594c246957974a16c8603803fedeff515edbee5f5c58"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/01-use-state.tsx": {
+      "bytes": 1000,
+      "sha256": "9e22cd1f74df87f34a0c3682e4aa7e948c582b4031b6226a054e384d609cc816"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/02-use-effect-deps.tsx": {
+      "bytes": 954,
+      "sha256": "5fb0307fd81f712a2e8109940201af26f925acab1d840b0f9539e1a8b615d077"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/03-async-metadata.tsx": {
+      "bytes": 1128,
+      "sha256": "62cf1868ef9bbef0bc2173118a0e90e894cb94f5dfa54ab8ad632c0a3da7fa0f"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/04-third-party-react.tsx": {
+      "bytes": 1183,
+      "sha256": "74b145ed7e3c0568dda453f01b9ec6cdaec37478791a5edd3941447f1490f5e3"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/05-lambda-config.tsx": {
+      "bytes": 1425,
+      "sha256": "961b9d599dab03e167775a14ee23cbee2d0c80ff8da4da34818d9433603c7ad8"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/06-warnings-only.tsx": {
+      "bytes": 1387,
+      "sha256": "38a93a2eeb5a4935afc56fba76eef263885e357901331e96a001f68417c269d4"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/07-custom-hook.tsx": {
+      "bytes": 1094,
+      "sha256": "eafc07dfb99f2e78246663219ea251a2b98f1a6daff94d8689aa4f8a34fab41c"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/08-mixed.tsx": {
+      "bytes": 1166,
+      "sha256": "4a3c2c65c563ff4af123dee0a90082a1e408f7fbfd6c14795940821956d2baa1"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/expected.json": {
+      "bytes": 2784,
+      "sha256": "fff7f57d87ec185c3f4b95debabcb1c8dd3ea8012af7b6b3a83486900fc095c5"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/README.md": {
+      "bytes": 2825,
+      "sha256": "1ecada7bc9e9313d188cc3e1d2c731ab5e41f4ab7b9ee157dfec91a63afe4b9d"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/validate.sh": {
+      "bytes": 3534,
+      "sha256": "75abb2f5a9d39591e75712113fd2a9ebe6bcae911b7bda33a1209aff101446b7"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/api-map.md": {
+      "bytes": 12431,
+      "sha256": "219409bd8854e4bd9b835335117a8fe3a02869250a7cf1e878253324190338e3"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/escape-hatch.md": {
+      "bytes": 5403,
+      "sha256": "047472599b5f38502f8419839740e3fcb2198ddba96211d70331c4ad3b6774c7"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/eval.md": {
+      "bytes": 5589,
+      "sha256": "70fb49186755905bf43777618bd51af2189413109dde76e4964b5724991baa3c"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/fonts.md": {
+      "bytes": 3246,
+      "sha256": "c7f59567c1f6d560c8c6f95577a86fabfafdc7517a5d7eaebb73d564ad955ad6"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/limitations.md": {
+      "bytes": 4857,
+      "sha256": "0fd94ffe3d0facd4c86467388c05f0804d4ea789dfcb1d9fb0757056cbb84167"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/lottie.md": {
+      "bytes": 4310,
+      "sha256": "28813c02483df1d5c0eb7137023bb59ac201fd4774aee6dac397e504affc0aec"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/media.md": {
+      "bytes": 3872,
+      "sha256": "7359c636de98d1aa48fd07adc284548ed224600bfa0eab85a8ce3a47c57709b6"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/parameters.md": {
+      "bytes": 4620,
+      "sha256": "518f6812b347421c8c6d9603b11f4d9fafa22a1e6d8c96a3f9efdba626909027"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/sequencing.md": {
+      "bytes": 5146,
+      "sha256": "2845311d3ee39bcd56a9ba24ff424c3d89c6fefa1eb3be259bb2f6ab188f680f"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/timing.md": {
+      "bytes": 6201,
+      "sha256": "cfa76638755202858600b28e3ada7372666efbcfd1b9b9e0b79760cafb0a177b"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/references/transitions.md": {
+      "bytes": 4500,
+      "sha256": "4d32d654ba5872fc8e55f0559415f61feafcdf20f1918ae724e4d14b76486873"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/scripts/.gitkeep": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/scripts/frame_strip.sh": {
+      "bytes": 3731,
+      "sha256": "0fa3be24da059beef23ee28b7e6a4640fa1e707594a6253f781c74fbe19e357f"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/scripts/lint_source.py": {
+      "bytes": 12162,
+      "sha256": "d76a3059cb9cf905d47a1b8b3498d3dc81aae37f409e1428cde7219b96bb324d"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/scripts/render_diff.sh": {
+      "bytes": 3066,
+      "sha256": "516be1130a6edbe5927106905349bafba3d8ff1a99b3f0e0394b6d0ecf7a223b"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/scripts/tests/fixtures/blocker.tsx": {
+      "bytes": 1853,
+      "sha256": "e12bc7d06340b71cebbdbc8aae9f948a21f7487dbccafcdea6be9f1936f7e4c0"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/scripts/tests/fixtures/clean.tsx": {
+      "bytes": 1379,
+      "sha256": "912f5a176e8b4eee7acbdf9a9334e1edcb14f6859cab397846ed8a63f13d080d"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/scripts/tests/smoke.sh": {
+      "bytes": 3635,
+      "sha256": "9a51cadfe9b6fe645096fc2e05d80849c6985abd3a92bd27cb985b3cdd3ce7b0"
+    },
+    "01_motion_video_generation/hyperframes/skills/remotion-to-hyperframes/SKILL.md": {
+      "bytes": 8938,
+      "sha256": "1f02264b42290b4e170edaba7d6d1d04b7ae399b4b5e4b43ecc9c1d9e8b2a34b"
+    },
+    "01_motion_video_generation/hyperframes/skills/tailwind/SKILL.md": {
+      "bytes": 6270,
+      "sha256": "a19824a7bedeeafe1639144cc986fdc9ddc9e26c3626bbfb34de67d61a53bc38"
+    },
+    "01_motion_video_generation/hyperframes/skills/three/SKILL.md": {
+      "bytes": 3537,
+      "sha256": "12dd949a36e878fae99aedee3b22de2fe11be32598970166c7c171a223a8fde1"
+    },
+    "01_motion_video_generation/hyperframes/skills/typegpu/SKILL.md": {
+      "bytes": 6688,
+      "sha256": "6a5036e107a051921066df2f12d1ddfb483902187aead82aed0b1a7650977f09"
+    },
+    "01_motion_video_generation/hyperframes/skills/waapi/SKILL.md": {
+      "bytes": 3217,
+      "sha256": "e465beaf82a4f2de0fc40c705bdddddf59d851fc96ebb339c931ed9458d30cfb"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/assets/sfx/CREDITS.md": {
+      "bytes": 1183,
+      "sha256": "79590c7738b0427b10f362f76b02cfd2643158a40e1d5fd787f9ac6b33bcf4ce"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/assets/sfx/manifest.json": {
+      "bytes": 4313,
+      "sha256": "198c90afa10060dffa51a119102b8548e0a9495477615e13ad81d5d0bc207b6a"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/references/beat-builder-guide.md": {
+      "bytes": 20886,
+      "sha256": "d4cb02c2eab9170de1bac02ffdc79a6a8436ff9f7afbfb786142d8d5b0801483"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/references/capabilities.md": {
+      "bytes": 57756,
+      "sha256": "28ee83617a67a105292cc79ef4b3b512f4837f74e36b73417b7a9af51570cb75"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/references/step-0-capture.md": {
+      "bytes": 4070,
+      "sha256": "79edb3ae84b1d3d449b804dd20da941aa9b4c472794a475692fb8a3c8db7c684"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/references/step-1-design.md": {
+      "bytes": 20761,
+      "sha256": "5da6e5018b1febb83ebaf2e3d4ffbf661a6a8c24e1e3fc39f9637517d3d35986"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/references/step-2-brief.md": {
+      "bytes": 14747,
+      "sha256": "a5d6fcbc5910f8728869c4082ae6b3f32c58094348a65379c0c267bbb84a467f"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/references/step-3-storyboard.md": {
+      "bytes": 48511,
+      "sha256": "acd54ef86d216d399a0a5d66829b45af3fe8ec7436de1d2efda166f481c93676"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/references/step-4-vo.md": {
+      "bytes": 12922,
+      "sha256": "4d8007f854757d4a18b6c50efd2e116a955fd6bbd48715fb67e7bcdc3e83622f"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/references/step-5-build.md": {
+      "bytes": 28233,
+      "sha256": "3dc7dcdba13bf5f972951c003337a017b109abdfa354f93809113a73a0c432ba"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/references/step-6-validate.md": {
+      "bytes": 23365,
+      "sha256": "1408111a6ed63394d128b689389a7854fb51cbd29ad3db82ed9d55d04a8a3931"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/scripts/w2h-verify.mjs": {
+      "bytes": 28767,
+      "sha256": "dd08ba974ad3063507d278f8cbf400d192fb808e85f890aa0fa2c83aac316cea"
+    },
+    "01_motion_video_generation/hyperframes/skills/website-to-hyperframes/SKILL.md": {
+      "bytes": 10225,
+      "sha256": "ec04e82cf44ffd71f7ccc600e3fa6f6ad28cbb6c411ddfc9b796f69b65b22d3b"
+    },
+    "02_video_editing_agent/video-use/.env.example": {
+      "bytes": 21,
+      "sha256": "0c534357ef58c2e0fb5bec492fa9b95717bb5ff7b823d6a68a811e26c6b162c7"
+    },
+    "02_video_editing_agent/video-use/.gitignore": {
+      "bytes": 850,
+      "sha256": "96f3170c59dc6cdf659330d43a713d0a2f73ac4b3ee68202adf98b99b22f096d"
+    },
+    "02_video_editing_agent/video-use/helpers/grade.py": {
+      "bytes": 13619,
+      "sha256": "b608e2028f1590429d19d5b6bfe3907e4c89ad72c4370d18026cff253e5c4a4f"
+    },
+    "02_video_editing_agent/video-use/helpers/pack_transcripts.py": {
+      "bytes": 7413,
+      "sha256": "8571693b23c62938b9a22c51b33284347d6bef8645372e226e39613bf4a23252"
+    },
+    "02_video_editing_agent/video-use/helpers/render.py": {
+      "bytes": 23966,
+      "sha256": "3494d81c136b39d40121b71ede5c0df4e318c7fd3036638f88233e50d5d19e99"
+    },
+    "02_video_editing_agent/video-use/helpers/timeline_view.py": {
+      "bytes": 14140,
+      "sha256": "4311fb57fa248ab6ab1032984c6075062ddff2fdef860938ca91aecac372f781"
+    },
+    "02_video_editing_agent/video-use/helpers/transcribe.py": {
+      "bytes": 5309,
+      "sha256": "e9ab49140d74d07ed49b4d2b6206190827fca3364f69058df55411f6f34060cd"
+    },
+    "02_video_editing_agent/video-use/helpers/transcribe_batch.py": {
+      "bytes": 3834,
+      "sha256": "1e8505b5d5ae0738d1237f2d6333d1977264c211465d0e15eea50e7c9449a44c"
+    },
+    "02_video_editing_agent/video-use/install.md": {
+      "bytes": 7901,
+      "sha256": "6d2ee51d168c3dbfa3b80cd36f45f1f09ae0704ccb1dfafaf4bb36049f5ff707"
+    },
+    "02_video_editing_agent/video-use/LICENSE": {
+      "bytes": 1089,
+      "sha256": "f77bf226b54339f5a8891f9edcfadf231c9cd9017a9aa3d9f566d4d6264b541d"
+    },
+    "02_video_editing_agent/video-use/poster.html": {
+      "bytes": 20280,
+      "sha256": "965047f0159e02405a9a761dedc3b8fdd6bd777a84a920be1f4085617e7c115f"
+    },
+    "02_video_editing_agent/video-use/pyproject.toml": {
+      "bytes": 473,
+      "sha256": "a7134ad4db17214a950b9d86f1f427c56ca2bb9ab41640ef7655287e401e6fbd"
+    },
+    "02_video_editing_agent/video-use/README.md": {
+      "bytes": 5628,
+      "sha256": "a00d0b6352f20e838c0a5934cc23787065f13306dc76fde0fb811ad31278ad4f"
+    },
+    "02_video_editing_agent/video-use/SKILL.md": {
+      "bytes": 23306,
+      "sha256": "17d4cbda68faf6232340c1a62952b0da307328554d2e613c116702175e8ea9e9"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/README.md": {
+      "bytes": 909,
+      "sha256": "8afaa305e8bb893db66afe6e64ad1d97b0cccafc1112506b0ec0c06836e5d388"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/animation-design-thinking.md": {
+      "bytes": 7366,
+      "sha256": "4ba9c29c53072ef4a9e5d3123e7ae1d3bafecf8effff1ee36eb0da1f999ee5f8"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/animations.md": {
+      "bytes": 9118,
+      "sha256": "282cedf9da9796508b563f19a60cf05a39ba4bee838c5aff2f479cbe251d2687"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/camera-and-3d.md": {
+      "bytes": 4267,
+      "sha256": "8b34d15636463e130e0995a73c044e93894d66322ca36f10a853cfc6c87dccf2"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/decorations.md": {
+      "bytes": 5208,
+      "sha256": "8800aa7977a23444344be5fc0f98660d59b75403aa0f64c8cc5671313e2336c0"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/equations.md": {
+      "bytes": 6302,
+      "sha256": "77b9aa93bb84141d68bfc35744aae91ed2875f09abc5d6344f51146621bd7bb5"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/graphs-and-data.md": {
+      "bytes": 4791,
+      "sha256": "ff977bbaded84f66dc818bd4e76abc10c94a2fe7521a2bed3067ca4d5eca12c8"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/mobjects.md": {
+      "bytes": 10072,
+      "sha256": "786e953d824dc5b989d62919dd81532f40d0a4a2a1d5fc533c4d7b5821bef4d5"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/paper-explainer.md": {
+      "bytes": 9588,
+      "sha256": "7526a2a79d7f52d4e5c32f4c1ef7e9ccbdcc624cf33d6a79ed08585a2272a5ad"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/production-quality.md": {
+      "bytes": 6094,
+      "sha256": "5b24c7f822e200210631a339dce826e7fc5becd45d9f415269b1e06efef4053f"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/rendering.md": {
+      "bytes": 5560,
+      "sha256": "c7330c82060835b1b0ad8db32bdf28dba00b80e25e2a46ead4419c4cbcc50e7b"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/scene-planning.md": {
+      "bytes": 2869,
+      "sha256": "c2a57dece2f64306283eb214e3ea993c76334231b6e06857e96964aecb43390d"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/troubleshooting.md": {
+      "bytes": 4454,
+      "sha256": "7e7817f2e13c0367774d8adb88fdb0996d6f29ef76fd488248310eb9395368b4"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/updaters-and-trackers.md": {
+      "bytes": 8760,
+      "sha256": "086db44e64b938a36ff881dea685adb5b1aea9d1fd73754b7b55bf8fcdbb1ea7"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/references/visual-design.md": {
+      "bytes": 4886,
+      "sha256": "631303301a63067d55e9d675587bbbaa1c95b6e8af628ef89ab203e56534abd8"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/scripts/setup.sh": {
+      "bytes": 935,
+      "sha256": "3406438dbd88f1aab196f86de4e93e93f735b3f56897c4a70eaeaa413f9df74d"
+    },
+    "02_video_editing_agent/video-use/skills/manim-video/SKILL.md": {
+      "bytes": 12247,
+      "sha256": "ab9541ab370cf989fe77cda4b46709ea5947a973f5187582ab7eef9c44851244"
+    },
+    "02_video_editing_agent/video-use/static/timeline-view.svg": {
+      "bytes": 12510,
+      "sha256": "a86c18c5e287f0fe850578a46fd9ad4e01a584fa16a93e03ddb16aec72b6737e"
+    },
+    "02_video_editing_agent/video-use/static/video-use-banner.png": {
+      "bytes": 511869,
+      "sha256": "a22497efc42640c79b921030e430d61f8f4a6005d83475cadeeb877320a76eb7"
+    },
+    "03_code_video_batch_production/remotion-skills/package.json": {
+      "bytes": 652,
+      "sha256": "3106018f3efdd4afd49ecd373a0c834897a9da7a1772abd825c0cb22ba68dc29"
+    },
+    "03_code_video_batch_production/remotion-skills/README.md": {
+      "bytes": 89,
+      "sha256": "c1ac5006d18b6334487034e884eaa1f8c50924212531a2d7a562c8d9e17f021c"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/3d.md": {
+      "bytes": 2378,
+      "sha256": "22c36e087eefd6cfef597bda54f72ae1f39099f9cf33ec38079dd53c4b08e651"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/assets/charts-bar-chart.tsx": {
+      "bytes": 3602,
+      "sha256": "17cd31ff098e6ac784c06480d6d3a126f6f72365654f76fa6e9b2526daab88f0"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/assets/text-animations-typewriter.tsx": {
+      "bytes": 2283,
+      "sha256": "fc710c71560df2837463dc0816cd0bd6459add1178ec7f031950a57eed9b94f1"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/assets/text-animations-word-highlight.tsx": {
+      "bytes": 2483,
+      "sha256": "162a9ad6f76b13ba01c2ffe9e344c6e4f1498cef48f6d7365571e60b2f0ac0e9"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/audio-visualization.md": {
+      "bytes": 5090,
+      "sha256": "ddb4440fdd236484a06fb39c81b532c48caa4365505b3b12438224832cb2857f"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/audio.md": {
+      "bytes": 3794,
+      "sha256": "869291300aebf7570241d5e1cb9f90fcd680a2f84e3e934145d3139627cbe798"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/calculate-metadata.md": {
+      "bytes": 3388,
+      "sha256": "a1ac366dd90f278efe95033d7df3124883064459db0e23b6760176eed8a45e13"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/compositions.md": {
+      "bytes": 3491,
+      "sha256": "e9188e9bc15b9846587c7700dcedc7f0ff668bb87471f83a6a9a2efb0920fc25"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/display-captions.md": {
+      "bytes": 5655,
+      "sha256": "ecb0a80936008bc1e8d614583d6a3122b0030b6856be66815394a23b796be19a"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/ffmpeg.md": {
+      "bytes": 1127,
+      "sha256": "c4ca51e6c36e778f5faebd3c8c74784e33e768c2ad06b044e613f02e9a4429a4"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/get-audio-duration.md": {
+      "bytes": 1415,
+      "sha256": "04a1e12146554e6eaae4bacf64a90c37abb2ce09c0f8e25cfd0a910f998d26f5"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/get-video-dimensions.md": {
+      "bytes": 1694,
+      "sha256": "7e69da749a5682a9aee902d1d99496e883ef6f3349501b792a77e3ec21a16c75"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/get-video-duration.md": {
+      "bytes": 1437,
+      "sha256": "caf1f4400541a40c022b5ddaee570ceda25b427b8644cdc798472f1594963c83"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/gifs.md": {
+      "bytes": 3848,
+      "sha256": "6297795299498cbc78c55c115a5b7c31a72ce88292d43869a60bfd950ba40b5c"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/google-fonts.md": {
+      "bytes": 1764,
+      "sha256": "57418341b6d8d8ef36d07cf36809c933615ff52c1d48e54ca8e3bb50be248413"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/html-in-canvas.md": {
+      "bytes": 3751,
+      "sha256": "b6fa70edffe634277bcd33da323ddb1152fe1ff456af02d018ca578ab65d6759"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/images.md": {
+      "bytes": 1535,
+      "sha256": "5165e43eaf340b20bb15de2a4edb5a741411e52f3aeb2cec9b5a1d41b96f88e8"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/import-srt-captions.md": {
+      "bytes": 2316,
+      "sha256": "6a3bb73fd1f65900cff1adaeabe8d2f8202a68d1abfbe6a912d73d73b7323f76"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/light-leaks.md": {
+      "bytes": 2378,
+      "sha256": "8d8ed12c79756a67466c5367789b0a509a3400bd7fcf3805dd36953eb7687c0c"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/local-fonts.md": {
+      "bytes": 1576,
+      "sha256": "48b9b81735ce8c3a5d76e7544706519cfb654272899defefdf9d31050b114211"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/lottie.md": {
+      "bytes": 1866,
+      "sha256": "5e6ba4adfe8a324613ab3f42b0335e25a19e28bb4f4533f6f1a140523fa193a8"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/maplibre.md": {
+      "bytes": 12926,
+      "sha256": "b9455aa4095ccbc770c19f4b24b9ed7ab7ae172101f067c8a48db471b0b7263a"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/measuring-dom-nodes.md": {
+      "bytes": 1007,
+      "sha256": "142d1ea3b493d643a6344c939bfdd1c5ff38a8c600dff016cde63fca99e12658"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/measuring-text.md": {
+      "bytes": 2923,
+      "sha256": "840e3c76e3ec966382935e5033cd5b0798f42602252a47d3603b77a4545b2c72"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/parameters.md": {
+      "bytes": 2496,
+      "sha256": "5736f189ac1e9e126f012d4971f62b02068b47994bdb6eef072b968e03dc4dd3"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/sequencing.md": {
+      "bytes": 3439,
+      "sha256": "f53f9de21681b01538b325a54e91a32834cd9fb67169f851c5553b01048d0e8c"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/sfx.md": {
+      "bytes": 897,
+      "sha256": "9b53bff185f1a1a389bd2eb006dbc611d8cb512259d0adc7c8ac0d9fb88253fe"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/silence-detection.md": {
+      "bytes": 2619,
+      "sha256": "d772d5f2e1e4030da52b7b8f258219ba3523d9fcf2d3cc0968e09fa9dce88c4f"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/subtitles.md": {
+      "bytes": 958,
+      "sha256": "e413eb817fc9e041dfb2e95bb3ed1306f661f503280fd49b591df24a2bee54d4"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/tailwind.md": {
+      "bytes": 431,
+      "sha256": "a208ad650fe0291057dc56ff6f98b62f5260a442b25b8b9fd9500d6d302da7c0"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/text-animations.md": {
+      "bytes": 720,
+      "sha256": "06c71f3928e0cde4d047d4ee10f99a8d0cb9b10160924a89c866ebbd9436667e"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/timing.md": {
+      "bytes": 4606,
+      "sha256": "3e4b01a46db2c58b461a46dc24fe92146ee52f137e8e3e5a0e2dcb925facdcc3"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/transcribe-captions.md": {
+      "bytes": 1967,
+      "sha256": "c28bc6bb42ea61e8021019839df8f9eabaab91da85950f098c9bf3f2f4b65505"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/transitions.md": {
+      "bytes": 6013,
+      "sha256": "511559fabab48f72fb33fcc7fe2c530620d70346edcf54ed669d95493f0e3c9a"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/transparent-videos.md": {
+      "bytes": 2373,
+      "sha256": "605d2e7ec91d17eec7ccdc9630edd0cae694b11494e6ecdddc9bec6ab3ae841a"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/trimming.md": {
+      "bytes": 1260,
+      "sha256": "d4b1717223cba2cae928f2c0031f260fafae1b8d27e05c1ee9f903857d65383f"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/videos.md": {
+      "bytes": 3680,
+      "sha256": "b7d50319e1bac1046cc4dcb66a77b594bc2f92d4266556e6b16cca3ae6a222be"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/rules/voiceover.md": {
+      "bytes": 3417,
+      "sha256": "101e749639b7fe50c13192dceee2f0c6bd73ed0886f607e71db85996750826c2"
+    },
+    "03_code_video_batch_production/remotion-skills/skills/remotion/SKILL.md": {
+      "bytes": 10016,
+      "sha256": "2461d2bcaf838175d5f54167b6a894a294a5c3541cadaed53fd77e07554513ba"
+    },
+    "03_code_video_batch_production/remotion-skills/src/index.ts": {
+      "bytes": 109,
+      "sha256": "f6557c63c3ea89e152ed3602f6fc31b393597a44b89245f0cec06f3b62b83a3a"
+    },
+    "03_code_video_batch_production/remotion-skills/src/Root.tsx": {
+      "bytes": 1076,
+      "sha256": "6b654e602690a7a4b38d6b27e11724d6616f3d99a4d228aee33857e9ab8d84ed"
+    },
+    "03_code_video_batch_production/remotion-skills/tsconfig.json": {
+      "bytes": 281,
+      "sha256": "070a5acb071d26980300c16ed58d245ac0c945ab7abaec5cc9d9062874eb04f4"
+    },
+    "04_ai_generative_media/generative-media-skills/.gitignore": {
+      "bytes": 324,
+      "sha256": "11272d5a9552d256d9588c00dc95e5111fe4dd6d442739aa0a8d3ff121e90dcf"
+    },
+    "04_ai_generative_media/generative-media-skills/core/edit/edit-image.sh": {
+      "bytes": 1750,
+      "sha256": "bc875f2805e3e0287f4201bb63ef80b091d1b1450315058ffa40d32280f7e037"
+    },
+    "04_ai_generative_media/generative-media-skills/core/edit/enhance-image.sh": {
+      "bytes": 8246,
+      "sha256": "fe4d3639e5e125f580b8ebac0c97953f33290cb79fe0c81309c863af7da70fb6"
+    },
+    "04_ai_generative_media/generative-media-skills/core/edit/lipsync.sh": {
+      "bytes": 5816,
+      "sha256": "e57315a5b49847d1b904e39f95621181854e46bd0e8142c37983bf97cc674bd1"
+    },
+    "04_ai_generative_media/generative-media-skills/core/edit/SKILL.md": {
+      "bytes": 1811,
+      "sha256": "125c3eac0712dc887033be762984d67c1addb0964fb242ba2e19d01447d990c7"
+    },
+    "04_ai_generative_media/generative-media-skills/core/edit/video-effects.sh": {
+      "bytes": 8840,
+      "sha256": "93a27e6a006cde3d8e7224e30a8aaa6f918e119346c6a127688b1ef20d82c9b0"
+    },
+    "04_ai_generative_media/generative-media-skills/core/media/create-music.sh": {
+      "bytes": 7680,
+      "sha256": "3b7abb313b907ab7151d6d1c1d0259330a7dd64b0368617c71f25818b12bf4a6"
+    },
+    "04_ai_generative_media/generative-media-skills/core/media/generate-image.sh": {
+      "bytes": 6223,
+      "sha256": "1e2b2c65434b7d2e0f9f44d49e940e1871b9a4628b142b442d56b67cbd0a5f54"
+    },
+    "04_ai_generative_media/generative-media-skills/core/media/generate-video.sh": {
+      "bytes": 5297,
+      "sha256": "b04c4426e1e877d9e4488ceb6f18a07f58356e3319dc8d8d6f123da3a6a54128"
+    },
+    "04_ai_generative_media/generative-media-skills/core/media/image-to-video.sh": {
+      "bytes": 9074,
+      "sha256": "f6c2ac8244879f421d6bfa1efbf8612bbef9a8413f3f69a226294d3ac16dad95"
+    },
+    "04_ai_generative_media/generative-media-skills/core/media/SKILL.md": {
+      "bytes": 1748,
+      "sha256": "d7115cb662c91d1f0bb4058d29d6b59d728dd33b6a7c2d4b3bdd67f0ebe6095d"
+    },
+    "04_ai_generative_media/generative-media-skills/core/media/upload.sh": {
+      "bytes": 1159,
+      "sha256": "b9c294f624e2b61a5de15817565c27b7d360061940f62376179fe6a85d7fa714"
+    },
+    "04_ai_generative_media/generative-media-skills/core/platform/check-result.sh": {
+      "bytes": 1041,
+      "sha256": "62aa90f883caf5adf8822fce004a779b966689a5c033730d956358d59fecf463"
+    },
+    "04_ai_generative_media/generative-media-skills/core/platform/setup.sh": {
+      "bytes": 850,
+      "sha256": "431f3687253f71c679f912f4bd79c1f2e57344e9a43633897ffdb7603bf8bdbc"
+    },
+    "04_ai_generative_media/generative-media-skills/core/platform/SKILL.md": {
+      "bytes": 991,
+      "sha256": "9c18e44bf21a963e722f85b43dc69ddd995c508350ccb78530f329a29d9fcbf2"
+    },
+    "04_ai_generative_media/generative-media-skills/library/edit/ai-clipping/scripts/run-ai-clipping.sh": {
+      "bytes": 7181,
+      "sha256": "8bb66aee6bf3150997fc0512a04486ed8deddc280c858c479e4c5bf0deabf87f"
+    },
+    "04_ai_generative_media/generative-media-skills/library/edit/ai-clipping/SKILL.md": {
+      "bytes": 7015,
+      "sha256": "ffe70f234d14d763de3003d1dd3846a99a4656f23dfb0c810438968b527c8796"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/3d-logo-animation/SKILL.md": {
+      "bytes": 2739,
+      "sha256": "6714f4006383ba19551edde66dbb0898ac459ac3a3ae36b5a13444bd5221ff81"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/ai-fight-scene/SKILL.md": {
+      "bytes": 8409,
+      "sha256": "404ef3338d770fbee90d2e6e635e6fb8920335a746e26c3cac731807a948c6b4"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/animal-video-generator/SKILL.md": {
+      "bytes": 3477,
+      "sha256": "ba8bcbdc573f719bba71775e76d7ee36cb66f0c295f87a337b6e228231121ba7"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/award-ceremony-video/SKILL.md": {
+      "bytes": 8308,
+      "sha256": "23f31d0fc3ad7704f3d3c05fbde17afdc700890aac392e4519fcb03f71c043e2"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/cartoon-dance-animation/SKILL.md": {
+      "bytes": 4728,
+      "sha256": "f02b5afb19916b935a9ff7343f8df6643e3eb4e853055f7c8623d64717765350"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/character-story-video/SKILL.md": {
+      "bytes": 4607,
+      "sha256": "2bd0c2397be3932fc50230eff62cd9e9c557a9f0a6ad3bc28ec2995f1ad16c57"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/cinema-director/scripts/generate-film.sh": {
+      "bytes": 2527,
+      "sha256": "e1db51d9dc4f03e15ecd54afd578adf531a1eae3ceed0ce5826c1c189207da25"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/cinema-director/SKILL.md": {
+      "bytes": 4519,
+      "sha256": "344a334cea5f79f45e45f7707013c3fef1976b67d5ced0ccfb2beeccb411c44b"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/drone-style-video/SKILL.md": {
+      "bytes": 3395,
+      "sha256": "646b9a64d9f8f59ed4d00c08ddc5c78aa35c14aa45ab2e175222929ce32dca9b"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/freeze-effect-video/SKILL.md": {
+      "bytes": 5107,
+      "sha256": "df30b62f1b05dbfb19fd35dffb419a26a34603b9b880fa1feac2584be47416b8"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/giant-product-showcase/SKILL.md": {
+      "bytes": 3130,
+      "sha256": "d90b320e7f1445065a57e7a7bc7c57b9d68c449b892340df5ab52e40d2d3363e"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/jewelry-product-video/SKILL.md": {
+      "bytes": 3249,
+      "sha256": "690c483000ae5c976e5c364186314061264947b682d795e06ef7e4b277613378"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/music-video/SKILL.md": {
+      "bytes": 2669,
+      "sha256": "3675b53c5f9d277ef1ae5a8ebec34081d8a5d463d7adc0afdcb5bf5341d282a4"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/one-shot-video/SKILL.md": {
+      "bytes": 2714,
+      "sha256": "4ee977a8c719e4a108b0b4c4bfdd5c078219bbcaf49218a1350e8901c755de13"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/product-ad-cinematic/SKILL.md": {
+      "bytes": 3350,
+      "sha256": "a9d5ccd03de0dce4d31a7c5e194dc5ab23cc5cfb0c9c349b9185f947cb4857e3"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/product-showcase-video/SKILL.md": {
+      "bytes": 3064,
+      "sha256": "ceb889d12fe257f4ac2c4bec0c344c7a1fd9821988eeea5c8ece602b46461409"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/product-video-ad-maker/SKILL.md": {
+      "bytes": 2857,
+      "sha256": "d13b503078907f2a41773274b4f11a838c976fd054a9fd5eab5c869d9b7a170e"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/seedance-2/scripts/generate-seedance.sh": {
+      "bytes": 33536,
+      "sha256": "5a4a83eba9f2c233c84ff9b318fc2510efb2bdbfa056d9de4495678888eccaa9"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/seedance-2/SKILL.md": {
+      "bytes": 27777,
+      "sha256": "d13909d4f14a1ec23745680a1fd17772f0c556631bf74fad6274293002ca5593"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/storyboard-to-cooking-video/SKILL.md": {
+      "bytes": 8937,
+      "sha256": "5151a879e62a1efef6db806c1ea5163ebd23dd7f863b54494ac8d9be52e44a96"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/talking-baby-video/SKILL.md": {
+      "bytes": 2637,
+      "sha256": "17416e13821d48000136b2d6cabf5ed92396f68d4edfbfeb66a423062fc8a0fe"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/ugc-lifestyle-try-on/SKILL.md": {
+      "bytes": 3849,
+      "sha256": "41245dd7fc8d6ea71cd910bcec22ef1149efc0eb8e69805ce4de03984ba2a12c"
+    },
+    "04_ai_generative_media/generative-media-skills/library/motion/ugc-video-factory/SKILL.md": {
+      "bytes": 6809,
+      "sha256": "e0c1c69d18b9cc4bb9b159bef2a4281a118eb495f8cd5ce38a9a0a3f68e8cc6f"
+    },
+    "04_ai_generative_media/generative-media-skills/library/social/instagram-post/SKILL.md": {
+      "bytes": 2917,
+      "sha256": "285ce7d37de9c7febfb8eeefd172ab672bd3b176e86121b94ab21ab46d446cbd"
+    },
+    "04_ai_generative_media/generative-media-skills/library/social/product-campaign/SKILL.md": {
+      "bytes": 4633,
+      "sha256": "71edd0148133c56c8f6880bb18b8b9f6f5bc57eda4cb8b60c2bfffda89d8efab"
+    },
+    "04_ai_generative_media/generative-media-skills/library/social/rednote-cover/SKILL.md": {
+      "bytes": 3383,
+      "sha256": "3e13c608d386fe4187887aed355ef24db80abf7736792bcfc6f6c1c9541db424"
+    },
+    "04_ai_generative_media/generative-media-skills/library/social/social-media-video/scripts/run-social-video.sh": {
+      "bytes": 11557,
+      "sha256": "592d787a41104a747c6f8385dd13adf9a02f4c3074327db236572304b137cb53"
+    },
+    "04_ai_generative_media/generative-media-skills/library/social/social-media-video/SKILL.md": {
+      "bytes": 11778,
+      "sha256": "c3ad15d121e8318ebe45fba7a76857bbb04e561948ad91e4142ca5477e3ab30a"
+    },
+    "04_ai_generative_media/generative-media-skills/library/social/social-pack/SKILL.md": {
+      "bytes": 2419,
+      "sha256": "e4049b02619b9f644a18beb0ec7fe60f79b07ec6df2bc23d8872742b190f6165"
+    },
+    "04_ai_generative_media/generative-media-skills/library/social/ugc-ads-workflow/SKILL.md": {
+      "bytes": 3890,
+      "sha256": "1569119e74d7883a9542e52e14f1ba479fd60d8da9abd779bbbaff7e92d2cd40"
+    },
+    "04_ai_generative_media/generative-media-skills/library/social/youtube-shorts/scripts/run-youtube-shorts.sh": {
+      "bytes": 5175,
+      "sha256": "837ddffa938eec5a98b140d986d84c3f80fc86ffd36c2346c8d32821630a2c21"
+    },
+    "04_ai_generative_media/generative-media-skills/library/social/youtube-shorts/SKILL.md": {
+      "bytes": 6197,
+      "sha256": "f00384f6e3fca56c98463585d2fb19fee4c16bce8f5b1a311647e9e441d0375e"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/action-figure-generator/SKILL.md": {
+      "bytes": 2540,
+      "sha256": "de8c77e6ca4f9d931cec3ce16791758c40d9786c510163f386aaa5bdfe47fd9a"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/ad-creative/SKILL.md": {
+      "bytes": 4049,
+      "sha256": "c8e2c24cddb76267eb510ba6b873a1597cd89d53d490201879e77e74e292fa41"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/amazon-product-listing/SKILL.md": {
+      "bytes": 4411,
+      "sha256": "70046b98878dee30265b9ae8d3e565c02fdd69bbc139c4ca9695d8f7cb699133"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/blog-header/SKILL.md": {
+      "bytes": 2994,
+      "sha256": "0ff49eff09f0355c1e0c397e88904e1a581100891bad64cdf4c731fd77243144"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/brand-kit/SKILL.md": {
+      "bytes": 3948,
+      "sha256": "6e95fe3e2d80c1f28098d07b7a6c7e0fbc7642629b6d4e3d04eaa19c61d7d396"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/brochures/SKILL.md": {
+      "bytes": 4159,
+      "sha256": "f58d06d36f8a0a891fa6d21d6215836a5df61239b8ea1a34d95697877438c491"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/chibi-collage-effect/SKILL.md": {
+      "bytes": 5158,
+      "sha256": "94f3b447326c67ebc674ae1af094b2c80844b99fcc6149e4d72858b43ef38a6a"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/color-analysis-board/SKILL.md": {
+      "bytes": 4287,
+      "sha256": "99701bcd07909d348fdaa1fba87221aff3303d6b337264182a6c86cecbcc2655"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/couple-grid-creator/SKILL.md": {
+      "bytes": 2496,
+      "sha256": "b38fa6bf27432299fbe26686505c0f997931ba667ae126b7ecbe37553603a906"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/design-guide/SKILL.md": {
+      "bytes": 4431,
+      "sha256": "504cd9e447551e58449c7dbde77acd6cf58958b554a701a7fec59192ff7ccfa5"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/fashion-try-on/SKILL.md": {
+      "bytes": 3032,
+      "sha256": "a997a89327abb72781f0355924cf515d82f160cd9724a80c867e8b97945f5d65"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/floor-plan-rendering/SKILL.md": {
+      "bytes": 2682,
+      "sha256": "11ef1a42b577fd62057669fce146881f9d8d4b06981c4b7c662557bf90f65d30"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/interior-design-visualizer/SKILL.md": {
+      "bytes": 3137,
+      "sha256": "4e27b0b110c5239dc159ba006128b219d9553c00ef0002aea1f1c2e45acd9bd4"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/interior-design/SKILL.md": {
+      "bytes": 3914,
+      "sha256": "6871ba192562277357a5b25f05ea8de5958ce9a57794f6ff78b8ee20580d30f4"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/keyboard-art-maker/SKILL.md": {
+      "bytes": 2092,
+      "sha256": "1dc0148ca4b81435f352f76c3e1be57556b23164e25f8b18fb7e135b9f94d7f1"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/logo-branding/SKILL.md": {
+      "bytes": 4421,
+      "sha256": "8aceb583885e9b3c5c37363ad56c978c45df23d15eb1490b235e905b5c26649f"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/logo-creator/scripts/create-logo.sh": {
+      "bytes": 1294,
+      "sha256": "a0bc6fbac41c21065211263a938afe39493737e29b5f007d5fdd5f46e03b0761"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/logo-creator/SKILL.md": {
+      "bytes": 3515,
+      "sha256": "13d17731350eeb4f7dfc22d51e428ea133086d7aaf9a72981b4e16f29cea96f5"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/logo-generator/SKILL.md": {
+      "bytes": 3143,
+      "sha256": "b87a045e4df8956e16c73409eedab5d1fb5452629302f1399206bcf8b205dc99"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/multi-angle-reshoot/SKILL.md": {
+      "bytes": 3956,
+      "sha256": "0c6bd4e4fba05fb690d8e93a0119c55728aab01ff954b4373f3444c995f869fa"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/multi-angle-shots/SKILL.md": {
+      "bytes": 4533,
+      "sha256": "8c08fc7ff4d740eb1230814c1cca399560b4078dfaa6150dbb70e1a36e85f226"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/nano-banana/scripts/generate-nano-art.sh": {
+      "bytes": 1855,
+      "sha256": "0b08dc9c1bd27597b3e4c0ea53e423485f2cc0209e96e03e797cc15be277533e"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/nano-banana/SKILL.md": {
+      "bytes": 3895,
+      "sha256": "5bee4bf4f1adee75696bec09aca9dec002299a5025dee659e74497c0d3b744d0"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/photo-pack-generator/scripts/generate-pack.sh": {
+      "bytes": 18137,
+      "sha256": "3f7cd031f170daeb5f8c1825acddf604a3590bd58efa7317bd2baf45fb2d6e4d"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/photo-pack-generator/SKILL.md": {
+      "bytes": 4086,
+      "sha256": "d186136456b59568b651e96c2d70edd0979631d5d348d8d791f81b0ab31b0caf"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/selfie-with-celebrities/SKILL.md": {
+      "bytes": 3860,
+      "sha256": "a15cd19bec8f98d8e099107845b5963a909fbed6ba93bf91596e4b19d4a9149c"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/storyboard/SKILL.md": {
+      "bytes": 2481,
+      "sha256": "69393de51f25a84823ae18c6c7e12b9d1168bd39152cca5848c8e6172489d2e2"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/ui-design/scripts/generate-mockup.sh": {
+      "bytes": 1676,
+      "sha256": "7403a4691c5e5847108441c028ef67cc81b49c68c95ccf8139e17632b753a095"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/ui-design/SKILL.md": {
+      "bytes": 3636,
+      "sha256": "299443534caf157e6bb1cf40bac4d3e07b6e4a5575b60ccd1a859e565482f87a"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/url-to-design/SKILL.md": {
+      "bytes": 3595,
+      "sha256": "530e33f8225444961f5e9bae62ba67db446accbe2374249015a5187525e67fcb"
+    },
+    "04_ai_generative_media/generative-media-skills/library/visual/youtube-thumbnail/SKILL.md": {
+      "bytes": 3370,
+      "sha256": "f78d6e35f97d0bf1442c5db3eb8a07a2b1034d02eb4b905c136afe428df71bd2"
+    },
+    "04_ai_generative_media/generative-media-skills/library/workflow/scripts/discover-workflow.sh": {
+      "bytes": 415,
+      "sha256": "375dd90abdbf7245411dc079eba0f19c9192b96d8ba089331f40c270661803bc"
+    },
+    "04_ai_generative_media/generative-media-skills/library/workflow/scripts/generate-workflow.sh": {
+      "bytes": 925,
+      "sha256": "ca2ccb82d3034feeb214c7668807ae428f11978b0a4eef88a3c4a21a3ca0a3de"
+    },
+    "04_ai_generative_media/generative-media-skills/library/workflow/scripts/interactive-run.sh": {
+      "bytes": 389,
+      "sha256": "ff9c259671b2c7d9f677f1a892bceb1afaf1e0dd507bcbdff557c8721cfbf12a"
+    },
+    "04_ai_generative_media/generative-media-skills/library/workflow/scripts/list-workflows.sh": {
+      "bytes": 410,
+      "sha256": "e00a465bc006b96f61dff610aa4cf3cc32d2f34483bdccc1bed7b0a6a785fb71"
+    },
+    "04_ai_generative_media/generative-media-skills/library/workflow/scripts/run-workflow.sh": {
+      "bytes": 1015,
+      "sha256": "63d31574736f151a4bf15fbbf198a5d876d0c0ae9b6236eb1ab0050770dfdf0b"
+    },
+    "04_ai_generative_media/generative-media-skills/library/workflow/SKILL.md": {
+      "bytes": 6815,
+      "sha256": "4addabd20edf2a08b2c39d28b80cf79a75cbc751fb2cf7e6168b51dc25ae551d"
+    },
+    "04_ai_generative_media/generative-media-skills/LICENSE": {
+      "bytes": 1077,
+      "sha256": "5ca2920d4f56954100c8f365461aba7b6c6154da49734f7b2703d9275ad49d11"
+    },
+    "04_ai_generative_media/generative-media-skills/media_outputs/cld6-demo.webp": {
+      "bytes": 479774,
+      "sha256": "794956615fdbf49a7ae2448d808adfdc26e28dedd9f4635988f560e45f28b7a9"
+    },
+    "04_ai_generative_media/generative-media-skills/media_outputs/muapi_1772030030.jpg": {
+      "bytes": 791445,
+      "sha256": "735ffaeb073f92053a6a838f28bb65fbe8106fdbe16a1924f4f311768edb5336"
+    },
+    "04_ai_generative_media/generative-media-skills/media_outputs/muapi_1772030623.jpg": {
+      "bytes": 286181,
+      "sha256": "f5703c1fa57221cefe47d634aed58f4896e13b22e951809b7d0ed740ad1902a5"
+    },
+    "04_ai_generative_media/generative-media-skills/README.md": {
+      "bytes": 16672,
+      "sha256": "8bca5db625db01b15089459c85ec7310510b32743df7cecf8fd3dce3924fa921"
+    },
+    "04_ai_generative_media/generative-media-skills/schema_data.json": {
+      "bytes": 656598,
+      "sha256": "a6f00ad69ea079e04c92fc243b76f1c267c566137fa8dce3efae4140ae82eedd"
+    },
+    "05_chinese_video_editing/videocut-skills/.gitignore": {
+      "bytes": 116,
+      "sha256": "59f39c330570c2b12e8122f4bf11436b87a78211094f683f79b336f18c274525"
+    },
+    "05_chinese_video_editing/videocut-skills/README.md": {
+      "bytes": 6088,
+      "sha256": "9c04bb839297bbc3481b59eb82b71d975b7b4c44ced726505ec210bf470aa669"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/scripts/cut_video.sh": {
+      "bytes": 5931,
+      "sha256": "9abc12ca2858689d375f9861e4870aa9b46e75029af205332660d4e49831a01a"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/scripts/generate_review.js": {
+      "bytes": 42252,
+      "sha256": "46ad831c08bf371197a03967ab9ad7d177448528ea1c89c9d67c4854f07be094"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/scripts/generate_subtitles.js": {
+      "bytes": 3351,
+      "sha256": "7b5917435307180dfa6c5e19d3d3c11323979b367c7f5f749d7c9c19b4964035"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/scripts/requirements-asr.txt": {
+      "bytes": 92,
+      "sha256": "f14d4e4637314c08a4150fd82481a854799cc44697e25fef0dc58681c2f4fd69"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/scripts/review_server.js": {
+      "bytes": 13877,
+      "sha256": "9c1a171a725c032e9f3512af4a63451184c96d3426d2785acab843c5f69db2ff"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/scripts/transcribe_local.py": {
+      "bytes": 4971,
+      "sha256": "cd4a86ffd89914e3b5c20313fd5b4f30fb8bef18dc228f61242f3ecf6478ee74"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/SKILL.md": {
+      "bytes": 9488,
+      "sha256": "2b8f2043194cafb9ca25b5595224fb2a80ee56ddbc6a111a62b605f1974e0eaa"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/用户习惯/1-核心原则.md": {
+      "bytes": 1739,
+      "sha256": "3f6e19adbfc5e97a595c204f4b05ce39ac24bc6ecc15163b59f92e0edd8db7d9"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/用户习惯/2-语气词检测.md": {
+      "bytes": 675,
+      "sha256": "9bd79f5313958c360da53b6938e4406fb989f743e5f9412a269edd9d3eaca139"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/用户习惯/3-静音段处理.md": {
+      "bytes": 919,
+      "sha256": "ffb6becb761aa87c1c1e9b8d81de202d2627d224a829e76edea507fc8079a4d5"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/用户习惯/4-重复检测.md": {
+      "bytes": 2153,
+      "sha256": "f9a88e239563c62265b0f3780d0346484199fcc37b138273ef681203722879e7"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/用户习惯/5-卡顿词.md": {
+      "bytes": 548,
+      "sha256": "67ca77ca1a263be7c7b23d86c105527d0c138a9fd0d0ddb89f0ee3b03b72e717"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/用户习惯/7-连续语气词.md": {
+      "bytes": 591,
+      "sha256": "5e6ab589ea1e6d608072e13ffb250825027754c2750f270468474a9fc2dd0793"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/用户习惯/9-残句检测.md": {
+      "bytes": 2487,
+      "sha256": "40e67883d5ce98dc32e9f821266fc6f82ff065631eed933049ef4984f5fb3c61"
+    },
+    "05_chinese_video_editing/videocut-skills/剪口播/用户习惯/README.md": {
+      "bytes": 1169,
+      "sha256": "fadc6a2aed67020c748801adc1a94ee52d1bf7c3bc64d3a9a215976972b95562"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/references/capcut-mate.md": {
+      "bytes": 2079,
+      "sha256": "b538e4ef7304cff1409542c543ba6a2197a2ea09d1c41791d53882b3dc1b8fe0"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/references/动画清单.md": {
+      "bytes": 1658,
+      "sha256": "32ab0906ae685a92b1d004d1c450d9327ef0823a38480ca667d8708b285e8d1e"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/references/样式预览.html": {
+      "bytes": 22964,
+      "sha256": "0342602ae228aa683575456e4b04b95cf6f4f6b04f591ccea57af0d239dca62f"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/references/花字清单.md": {
+      "bytes": 1637,
+      "sha256": "e03e389119da2ed7d70ca28d3e6fd974b690df76d263f922a932fe273c78221d"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/references/路径与沙盒.md": {
+      "bytes": 1919,
+      "sha256": "138a336fbf8b4092d7a61b19068f349b1f98f3be5a7bc98de07c7dc4cb830c75"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/references/错词字典模板.md": {
+      "bytes": 1356,
+      "sha256": "7a7b6c0c14e3ce95155f19bbae3f31270fefb66faa5dd2b463e890e64c07fcfb"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/scripts/setup.sh": {
+      "bytes": 2678,
+      "sha256": "78e893453796767b727a762740a58d242d053896d7d1093cd93ad8acb9d1a7c2"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/scripts/srt_to_draft.py": {
+      "bytes": 5424,
+      "sha256": "acffc19316a1f35df14ee9b1ab80ac1b2167c700102e99a42bbe28f60f633763"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/scripts/stop.sh": {
+      "bytes": 214,
+      "sha256": "b101b8f4443fc59101c9b83e2ade9dfa7a621d759f43e40ea4c644794dd98488"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/SKILL.md": {
+      "bytes": 7259,
+      "sha256": "f39827ce4740a09a1eaa9c2737d2e92ce226b61699bed69725237be9806f8bb7"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/安装/README.md": {
+      "bytes": 469,
+      "sha256": "a58f427556a880dc712fd82c4ad000c0b2242350193887a8a06967523a0966cf"
+    },
+    "05_chinese_video_editing/videocut-skills/导入字幕/安装/SKILL.md": {
+      "bytes": 1588,
+      "sha256": "66edf54d35d65680745b1fba672fbb3895d131e2c606df77bc2740aa1fc0bd22"
+    },
+    "05_chinese_video_editing/videocut-skills/自进化/README.md": {
+      "bytes": 507,
+      "sha256": "5673461d27147b07c3dc0d84e568cc8e0c30aedc4bb567a41eb20af804d04c78"
+    },
+    "05_chinese_video_editing/videocut-skills/自进化/SKILL.md": {
+      "bytes": 2859,
+      "sha256": "c3df6d5969cb66cbc6dc864796db45ed8b6e372ba26198597bd3771d64b92b03"
+    },
+    "05_chinese_video_editing/videocut-skills/高清化/scripts/hd_export.sh": {
+      "bytes": 3060,
+      "sha256": "f75362f2d962e2efd7644d5bd6ed9e2811c9d78db395ce14c6add2c5905c6bfd"
+    },
+    "05_chinese_video_editing/videocut-skills/高清化/SKILL.md": {
+      "bytes": 3257,
+      "sha256": "5d853ec488094bd062b445120d1ebb97a433b42b8430407852872393e2be5c92"
+    },
+    "06_seedance_prompt_storyboard/seedance2-skill/.gitignore": {
+      "bytes": 189,
+      "sha256": "862beb502ab67e47c7a765eb3e12098b0aabe36488befcef1e40d29c15eb1fb5"
+    },
+    "06_seedance_prompt_storyboard/seedance2-skill/LICENSE": {
+      "bytes": 1093,
+      "sha256": "d967814eddb04e1a043a8e13a80d54ca11a81a8bf81810d85cf01d010190eead"
+    },
+    "06_seedance_prompt_storyboard/seedance2-skill/README-zh.md": {
+      "bytes": 1614,
+      "sha256": "d7fa7e939be9d59ed9b6d7b99d1707a05733bddee573feeaba20095cbc4b365a"
+    },
+    "06_seedance_prompt_storyboard/seedance2-skill/README.md": {
+      "bytes": 1681,
+      "sha256": "0d7206e44b08c971afc54677a13b65a7fe07363f68cd9233117f9e8f2c20df33"
+    },
+    "06_seedance_prompt_storyboard/seedance2-skill/SKILL.md": {
+      "bytes": 15715,
+      "sha256": "8f354f4726e6a8849d96c5a9933cad052f5b9f5efca31ab797776b0d4fad9b8a"
+    },
+    "06_seedance_prompt_storyboard/seedance2-skill/zh/SKILL.md": {
+      "bytes": 17886,
+      "sha256": "7df1ad278577c8481a6ab54e279e3efe6e3d427b0e509f632f5481476d9f7773"
+    },
+    "install.ps1": {
+      "bytes": 677,
+      "sha256": "e7ef83fab58b6eaac36339d4b79ae6674b94963699edb30b89f63b6b8c5ae7c2"
+    },
+    "README-优化版.md": {
+      "bytes": 1636,
+      "sha256": "ec59c6a6447261d95332f72e406589e7ff1589d1a98d969845cbf663f771e409"
+    },
+    "references/visual_direction.md": {
+      "bytes": 1167,
+      "sha256": "fb7f1e21baec4179d3fe538ae70c45d6d3ec40b855a17dfc5c7b096ec915a3eb"
+    },
+    "scripts/qa_video.py": {
+      "bytes": 5439,
+      "sha256": "08de25c4b01cebfee1875b791ba10f5ce646304118b99818e454b7e08dce876a"
+    },
+    "SKILL.md": {
+      "bytes": 4377,
+      "sha256": "86a803092e2daaebc5a189cdb4509b527f59d7e2b329ef772862abb80b2c6dd2"
+    }
+  }
+}

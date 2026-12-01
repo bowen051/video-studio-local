@@ -1,0 +1,9 @@
+.env
+提交/
+**/log/
+**/memory/
+导入字幕/capcut-mate/
+导入字幕/capcut-mate.log
+导入字幕/output/
+
+.venv/
